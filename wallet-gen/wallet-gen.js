@@ -87,21 +87,15 @@ async function main() {
 [[wallets]]
 wallet-id = "wallet-${i}"
 mnemonic = "${mnemonic}"
-
-[wallets.ethereum]
-private-key = "${evmWallet.privateKey}"
-public-key = "${evmWallet.publicKey}"
-address = "${evmWallet.address}"
-
-[wallets.cosmos]
-private-key = "${cosmosWallet.privateKey}"
-public-key = "${cosmosWallet.publicKey}"
-address = "${cosmosWallet.address}"
-
-[wallets.solana]
-private-key = "${solanaWallet.privateKey}"
-public-key = "${solanaWallet.publicKey}"
-address = "${solanaWallet.address}"
+eth-private-key = "${evmWallet.privateKey}"
+eth-public-key = "${evmWallet.publicKey}"
+eth-address = "${evmWallet.address}"
+cosmos-private-key = "${cosmosWallet.privateKey}"
+cosmos-public-key = "${cosmosWallet.publicKey}"
+cosmos-address = "${cosmosWallet.address}"
+solana-private-key = "${solanaWallet.privateKey}"
+solana-public-key = "${solanaWallet.publicKey}"
+solana-address = "${solanaWallet.address}"
 `;
     
     fs.appendFileSync(outputFile, walletData);
